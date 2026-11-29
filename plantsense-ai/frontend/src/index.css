@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+body { @apply bg-sand-50 text-slate-800 antialiased dark:bg-forest-950 dark:text-slate-200; font-family: Inter, ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; }
+:focus-visible { @apply outline-none ring-2 ring-emerald-500 ring-offset-2 ring-offset-sand-50 dark:ring-offset-forest-950; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
