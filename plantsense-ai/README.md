@@ -1,4 +1,5 @@
 # PlantSense AI — AI-Based Plant Stress Detection Using IoT Sensors
+#this is project for my MPD.
 
 A camera-free plant stress detection platform: four environmental sensor features go in, a **locally trained scikit-learn model** classifies the plant as **Healthy / Water Stress / Heat Stress**. No paid or external AI API is used.
 
