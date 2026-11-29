@@ -1,0 +1,43 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+*.kdbx
+# Runtime data
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+uploads/
+workspace/
+logs/
+*.log
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Node
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.turbo/
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
