@@ -1,3 +1,4 @@
+import { Count } from "./fx";
 import { Info } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
@@ -55,7 +56,7 @@ export default function ManualForm() {
             <div className="flex flex-wrap items-center gap-2"><Badge tone={classTone(result.predicted_class)}>{result.predicted_class}</Badge><span className="text-xs text-slate-500">model {result.model_algorithm} • v{result.model_version}</span></div>
             <p>{result.interpretation}</p>
             {result.probabilities && <div><p className="mb-1 text-xs font-semibold text-slate-500">Model-estimated probabilities (not necessarily calibrated)</p>
-              {Object.entries(result.probabilities).map(([c, p]) => <div key={c} className="mb-1 grid grid-cols-[6rem_1fr_3rem] items-center gap-2 text-xs"><span>{c}</span><div className="h-2 rounded bg-slate-200 dark:bg-forest-800"><div className="h-2 rounded bg-emerald-500" style={{ width: `${p * 100}%` }} /></div><span>{(p * 100).toFixed(0)}%</span></div>)}</div>}
+              {Object.entries(result.probabilities).map(([c, p]) => <div key={c} className="mb-1 grid grid-cols-[6rem_1fr_3rem] items-center gap-2 text-xs"><span>{c}</span><div className="h-2 rounded bg-slate-200 dark:bg-forest-800"><div className="h-2 rounded bg-emerald-500" style={{ width: `${p * 100}%` }} /></div><span><Count to={Math.round(p * 100)} suffix="%" /></span></div>)}</div>}
             {result.warnings.map((w) => <p key={w} className="rounded-lg bg-amber-50 p-2 text-xs text-amber-900 dark:bg-amber-950/40 dark:text-amber-200">⚠ {w}</p>)}
             <p className="text-xs text-slate-500">Saved to history as a MANUAL reading.</p>
           </div>)}
